@@ -1,0 +1,46 @@
+Cahier de charge du projet REST Countries :
+Consignes:
+- Reproduire exactement le prototype dans son intégralité
+- Respecter les polices, tailles de texte, tailles de carte etc
+- Utiliser l'api rest country pour la liste des pays
+- Utiliser createBrowserRouter de react-router-dom pour le routage
+- Utiliser le context pour gérer l'état des modes dark et light
+- Utiliser soit css simple ou bootstrap ou tailwindCss avec React
+- Utiliser les layouts de react(se documenter sur ça pour l'implémenter)
+- Utiliser les hooks pour gérer la récupération et l'affichage des données 
+- Structurer bien les dossiers
+- Pour les cartes des pays créer un composant réutilisable qui sera mappé
+- Tout doit être fonctionnelle.
+
+src/
+│
+├── api/
+│   └── countriesApi.js
+│
+├── components/
+│   ├── CountryCard.jsx
+│   ├── Header.jsx
+│   ├── Loader.jsx
+│
+├── context/
+│   └── ThemeContext.jsx
+│
+├── hooks/
+│   └── useCountries.js
+│
+├── layouts/
+│   └── MainLayout.jsx
+│
+├── pages/
+│   ├── Home.jsx
+│   └── CountryDetails.jsx
+│
+├── router/
+│   └── router.jsx
+│
+├── styles/
+│   └── global.css
+│
+├── App.jsx
+└── main.jsx
+A rendre le Mercredi Prochaine à 08h inch'Allah
