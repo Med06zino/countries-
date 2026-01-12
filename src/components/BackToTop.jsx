@@ -34,6 +34,8 @@ const BackToTop = () => {
                     onClick={scrollToTop}
                     style={{
                         position: "fixed",
+                        display: "flex",
+                        margin: " 2px 0 2px auto",
                         bottom: "20px",
                         right: "20px",
                         padding: "10px 15px",

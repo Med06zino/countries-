@@ -1,5 +1,7 @@
 import { NavLink } from "react-router-dom";
 import { useEffect, useState } from "react";
+// import { UisHeart } from "@iconscout/react-unicons";
+
 
 
 export default function CountryCard({ country }) {
@@ -37,7 +39,9 @@ export default function CountryCard({ country }) {
           onClick={toggleFavorite}
           aria-label="Ajouter aux favoris"
         >
-          {isFavorite ? "⭐" : "☆"}
+          {isFavorite ? "♥" : "♡"}
+          {/* <UisHeart size="20" /> */}
+          {/* {{isFavorite ?  <UisHeart size="20" /> : <UisHeart size="20" />}} */}
         </button>
 
         <img src={country.flags.png} alt={country.name.common} />

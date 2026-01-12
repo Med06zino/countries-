@@ -77,6 +77,12 @@ function Home() {
                     </ul>
                 )}
 
+                <button
+                    className={`fav-btn ${showFavorites ? "active" : ""}`}
+                    onClick={() => setShowFavorites(!showFavorites)}
+                >
+                    <span className="fav-toggle-text">{showFavorites ? "Masquer les favoris" : "Voir les favoris"}</span>
+                </button>
                 <select value={region} onChange={e => setRegion(e.target.value)}>
                     <option value="">Filtrer par Continent</option>
                     <option>Africa</option>
@@ -85,16 +91,6 @@ function Home() {
                     <option>Europe</option>
                     <option>Oceania</option>
                 </select>
-                <button
-                    className={`fav-btn ${showFavorites ? "active" : ""}`}
-                    onClick={() => setShowFavorites(!showFavorites)}
-                >
-                    <span>{showFavorites ? "Masquer les favoris" : "Voir les favoris"}</span>
-                </button>
-                {/* <select value={sortOrder} onChange={e => setSortOrder(e.target.value)}>
-                    <option value="az">A ⭆ Z</option>
-                    <option value="za">Z ⭆ A</option>
-                </select> */}
             </div>
 
             <div className="grid fade-in">
